@@ -4,10 +4,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Mandar-Zade/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mandar-Zade/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Mandar-Zade/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mandar-Zade/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Graph Theory
 |  |
@@ -28,5 +30,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Mandar-Zade/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mandar-Zade/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+## Array
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Mandar-Zade/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+## Hash Table
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Mandar-Zade/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Mandar-Zade/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+## Sorting
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Mandar-Zade/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
